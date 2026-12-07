@@ -1,31 +1,31 @@
 {
   "inputs": {
-    "ring": "/home/brpt/BRPT_Python/brpt_x_x/.copy_result.tmp.a70VAz/results_ring/state_ring.json",
-    "prime": "/home/brpt/BRPT_Python/brpt_x_x/.copy_result.tmp.a70VAz/results_primes/state_prime_scan.json",
-    "C21": "/home/brpt/BRPT_Python/brpt_x_x/.copy_result.tmp.a70VAz/results_c21/summary_c21.json",
-    "PSPS": "/home/brpt/BRPT_Python/brpt_x_x/.copy_result.tmp.a70VAz/results_psps/summary_psps.json"
+    "ring": "/home/brpt/BRPT_Python/brpt_x_x/.copy_result.tmp.AqV0St/results_ring/state_ring.json",
+    "prime": "/home/brpt/BRPT_Python/brpt_x_x/.copy_result.tmp.AqV0St/results_primes/state_prime_scan.json",
+    "C21": "/home/brpt/BRPT_Python/brpt_x_x/.copy_result.tmp.AqV0St/results_c21/summary_c21.json",
+    "PSPS": "/home/brpt/BRPT_Python/brpt_x_x/.copy_result.tmp.AqV0St/results_psps/summary_psps.json"
   },
   "states": {
     "6k+/-1 candidates": {
-      "tested": 1013776000000,
-      "with_pair": 109778488166,
-      "without_pair": 903997511834,
+      "tested": 1014334000000,
+      "with_pair": 109836725239,
+      "without_pair": 904497274761,
       "distinct_pairs": 60,
       "max_ring": 7,
       "errors": 0,
-      "accepted": 109778488167,
-      "rejected": 903997511833,
-      "last_value": 3041328000001
+      "accepted": 109836725240,
+      "rejected": 904497274760,
+      "last_value": 3043002000001
     },
     "Primes": {
-      "tested": 586908202490,
-      "with_pair": 586908202487,
+      "tested": 587082673452,
+      "with_pair": 587082673449,
       "without_pair": 3,
       "distinct_pairs": 64,
       "max_ring": 7,
       "errors": 0,
       "failures": 0,
-      "last_value": 17280942873347
+      "last_value": 17286260873341
     }
   },
   "validations": {
